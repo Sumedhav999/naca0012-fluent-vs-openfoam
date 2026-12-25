@@ -1,0 +1,9 @@
+Fluent Force Report, wall zone airfoil, 12 deg, rerun 24/12/2026 (1000 iterations, Cy matches run1 to 16 digits)
+Coefficients (x, y):
+  Pressure  (-0.25009017, 1.2330711)
+  Viscous   ( 0.0065211479, 0.0017765075)
+  Total     (-0.24356902, 1.2348476)
+Forces [N] (x, y):
+  Pressure  (-112.54058, 554.88201)
+  Viscous   ( 2.9345166, 0.79942835)
+  Total     (-109.60606, 555.68144)

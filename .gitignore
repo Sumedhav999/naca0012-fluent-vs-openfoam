@@ -1,0 +1,28 @@
+# meshes and Workbench projects (large; keep on the Shadow PC / OneDrive)
+*.msh
+*.msh.gz
+*.msh.h5
+*.mshdb
+*.wbpj
+*.wbpz
+*_files/
+
+# Fluent case/data, autosaves, transcripts, launcher clutter
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.cas.gz
+*.dat.gz
+*.trn
+cleanup-fluent-*.bat
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# keep reference data and copied OpenFOAM force histories
+!data/*.dat
+!results/**/*.dat
